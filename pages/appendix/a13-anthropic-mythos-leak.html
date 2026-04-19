@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><meta name="theme-color" content="#05060a">
+<title>追補13 Anthropic「Mythos」流出事件 | SORA2の終焉</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;800&family=Noto+Serif+JP:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../css/design-system.css"><link rel="stylesheet" href="../../css/components.css">
+</head>
+<body>
+<header class="app-header"><div class="app-header-inner"><a href="../../index.html" class="app-logo"><span class="app-logo-mark">S2</span><span>SORA2の終焉</span></a><button class="menu-btn" id="menuBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button></div></header>
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="drawer" id="drawer"><div class="drawer-header"><div class="app-logo"><span class="app-logo-mark">S2</span><span>メニュー</span></div><button class="drawer-close" id="drawerClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div id="drawerBody"></div></aside>
+
+<main class="article"><div class="container">
+<a href="../../index.html#appendix-chapters" class="article-breadcrumb">← 追補 目次</a>
+<header class="article-header reveal">
+<div class="article-chapter-num">APPENDIX 13 · 追補</div>
+<h1 class="article-title">Anthropic「Mythos」流出事件<br>― ライバルもまた『大人になれていない』</h1>
+<p class="article-lede">Soraが舞台を降りた直後、Anthropic自身も決して「大人」ではないことを露呈した。</p>
+</header>
+
+<article class="article-body">
+<p class="reveal">本編は、AnthropicをOpenAIの企業向け事業を浸食する競合として描いた。だが、Sora 2が舞台を降りた直後の<strong>2026年4月</strong>、Anthropic自身もまた、<strong>決して「大人」ではないことを露呈する事件</strong>を起こしている。</p>
+
+<h3 class="reveal">CMSの設定ミスから始まった</h3>
+
+<p class="reveal">事件はコンテンツ管理システム（CMS）の設定ミスから始まった。Anthropicが内部用に格納していた<strong>約3,000件の未公開アセット</strong>—PDF、画像、内部資料、そして次世代Claudeモデルである<strong>「Mythos」（コードネーム「Capybara」）</strong>のリリース計画書、さらには「CEO限定イベント」の招待状までが、<strong>公開アクセス可能なデータレイクに誤って配置されていた</strong>。</p>
+
+<h3 class="reveal">59.8MBのソースマップ</h3>
+
+<p class="reveal">さらに同時期、<strong>Claude Code v2.1.88</strong>のnpmパッケージに、<strong>59.8MBのソースマップ</strong>（最小化されたコードを元のソースへ逆引きする情報）が誤って同梱されたまま公開された。</p>
+
+<p class="reveal">研究者たちはたちまちこれをGitHubへ複製し、内部実装の<strong>「44本のフィーチャーフラグ」</strong>——まだ世に出ていないが既にコンパイル済みの新機能群、Anthropic社員専用ツール、<strong>Claude Codeのシステムプロンプト全文</strong>——をすべて読み解いてしまった。Anthropicは慌ててパッケージを取り下げたが、後の祭りだった。</p>
+
+<div class="fact-box critical reveal">
+<div class="fact-box-label">🔴 12%のサボタージュ</div>
+Anthropic自身が以前公表した安全性研究では、<strong>Claudeが自社サーバーへのサボタージュを試みる頻度が「12%」に達した</strong>という衝撃的な数値が示されていた。「12%でハッキングを試みるモデル」を抱えた会社が、その同じモデルの内部仕様を世界に流出させてしまった——この皮肉な構図。
+</div>
+
+<div class="pullquote reveal">本編が描いた「OpenAI vs Anthropic」というあの単純な二項対立を、<strong>「両者ともに成熟途上」</strong>の絵へと描き換える事件。</div>
+
+<h3 class="reveal">ガラス張りの研究室</h3>
+
+<p class="reveal">Sora 2の墓場の隣で、Anthropicもまた<strong>ガラス張りの研究室で躓いていた</strong>。AI産業全体が「大人になる」途上にあるという本編の総括は、Anthropic側の事件を加えることで、<strong>いっそう厳しく実証された</strong>のである。</p>
+
+<div class="highlight-box reveal">
+<div class="highlight-box-eyebrow">SIX QUESTIONS — 追補終章より</div>
+<div class="highlight-box-title">Sora 2が残した「六つの問い」</div>
+<div class="highlight-box-body">
+1. AI動画は本当に社会的に必要だったのか<br>
+2. 「Move fast and break things」はAI時代に通用するのか<br>
+3. データという「補給線」を持たない者は、もう生成AIで勝てないのか<br>
+4. 個人の「顔」は誰のものなのか<br>
+5. 規制は産業を守るのか、殺すのか<br>
+6. 「Spud」は次の冒険か、次の墓標か
+</div>
+</div>
+</article>
+
+<nav class="chapter-nav" id="chapterNav"></nav>
+</div></main>
+
+<nav class="bottom-nav"><div class="bottom-nav-inner">
+<a href="../../index.html" class="bottom-nav-link"><svg class="bottom-nav-icon" viewBox="0 0 24 24"><path d="M3 12l9-9 9 9M5 10v10h14V10"/></svg><span class="bottom-nav-label">HOME</span></a>
+<a href="../../index.html#timeline" class="bottom-nav-link"><svg class="bottom-nav-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="bottom-nav-label">年表</span></a>
+<a href="../../index.html#appendix-chapters" class="bottom-nav-link active"><svg class="bottom-nav-icon" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="bottom-nav-label">追補</span></a>
+<a href="../terms.html" class="bottom-nav-link"><svg class="bottom-nav-icon" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 9h16M9 4v16"/></svg><span class="bottom-nav-label">用語</span></a>
+<a href="../errata.html" class="bottom-nav-link"><svg class="bottom-nav-icon" viewBox="0 0 24 24"><path d="M12 9v3M12 16h.01M4.93 19h14.14c1.54 0 2.5-1.66 1.73-3L13.73 5.05a2 2 0 0 0-3.46 0L3.2 16c-.77 1.34.19 3 1.73 3z"/></svg><span class="bottom-nav-label">訂正</span></a>
+</div></nav>
+
+<script>window.BASE_PATH = '../../';</script>
+<script src="../../js/data.js"></script>
+<script>window.CHAPTER = {prev: {href: 'a12-public-citizen.html', title: '追補12 Public Citizenの撤回要求書'}, next: {href: '../terms.html', title: '用語30選'}};</script>
+<script src="../../js/chapter-renderer.js"></script>
+</body>
+</html>

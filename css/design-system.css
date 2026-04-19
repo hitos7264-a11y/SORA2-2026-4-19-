@@ -1,0 +1,320 @@
+/* ==========================================================================
+   Sora 2 終焉 - Design System
+   スマホ完全特化 / モダンダークUI / グラスモーフィズム
+   ========================================================================== */
+
+:root {
+  /* Color tokens - Obsidian base with crimson accent */
+  --bg-void:        #05060a;
+  --bg-abyss:       #0a0b12;
+  --bg-deep:        #0f111a;
+  --bg-surface:     #141724;
+  --bg-elevated:    #1a1e2e;
+  --bg-overlay:     rgba(20, 23, 36, 0.72);
+
+  --border-faint:   rgba(255, 255, 255, 0.06);
+  --border-soft:    rgba(255, 255, 255, 0.09);
+  --border-strong:  rgba(255, 255, 255, 0.16);
+
+  --text-primary:   #f2f3f8;
+  --text-secondary: #b8bcce;
+  --text-tertiary:  #7a7f95;
+  --text-muted:     #4d5167;
+
+  /* Accent: 鎮魂のクリムゾン × AI industrial cyan */
+  --accent-crimson: #ff3d5a;
+  --accent-crimson-soft: #ff6b7f;
+  --accent-crimson-glow: rgba(255, 61, 90, 0.35);
+  --accent-amber:   #ffb547;
+  --accent-cyan:    #4fd9ff;
+  --accent-violet:  #9f7bff;
+  --accent-green:   #4ade80;
+
+  /* Status colors */
+  --status-correct: #4ade80;
+  --status-caution: #ffb547;
+  --status-wrong:   #ff3d5a;
+
+  /* Gradients */
+  --grad-obsidian:  linear-gradient(180deg, #0a0b12 0%, #05060a 100%);
+  --grad-hero:      radial-gradient(ellipse at top, rgba(255, 61, 90, 0.18) 0%, transparent 50%),
+                    radial-gradient(ellipse at bottom, rgba(79, 217, 255, 0.08) 0%, transparent 60%),
+                    linear-gradient(180deg, #0a0b12 0%, #05060a 100%);
+  --grad-crimson:   linear-gradient(135deg, #ff3d5a 0%, #ff6b7f 100%);
+  --grad-cyan:      linear-gradient(135deg, #4fd9ff 0%, #9f7bff 100%);
+  --grad-glass:     linear-gradient(135deg, rgba(255,255,255,0.04) 0%, rgba(255,255,255,0.01) 100%);
+  --grad-divider:   linear-gradient(90deg, transparent 0%, rgba(255,255,255,0.15) 50%, transparent 100%);
+
+  /* Typography */
+  --font-sans: 'Noto Sans JP', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Noto Serif JP', 'Hiragino Mincho ProN', 'Yu Mincho', serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', Menlo, monospace;
+
+  /* Spacing (8pt grid) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-20: 80px;
+
+  /* Radius */
+  --r-sm: 6px;
+  --r-md: 10px;
+  --r-lg: 16px;
+  --r-xl: 24px;
+  --r-pill: 999px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0,0,0,0.3);
+  --shadow-md: 0 8px 24px rgba(0,0,0,0.4);
+  --shadow-lg: 0 16px 48px rgba(0,0,0,0.55);
+  --shadow-glow: 0 0 32px var(--accent-crimson-glow);
+
+  /* Transitions */
+  --t-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --t-mid:  250ms cubic-bezier(0.4, 0, 0.2, 1);
+  --t-slow: 400ms cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Container */
+  --container-max: 640px;
+}
+
+/* ========== Reset ========== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  -webkit-tap-highlight-color: transparent;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--bg-void);
+  color: var(--text-primary);
+  font-size: 15px;
+  line-height: 1.75;
+  letter-spacing: 0.015em;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-image:
+    radial-gradient(circle at 20% 10%, rgba(255, 61, 90, 0.06) 0%, transparent 40%),
+    radial-gradient(circle at 80% 80%, rgba(79, 217, 255, 0.04) 0%, transparent 40%);
+  background-attachment: fixed;
+}
+
+img, svg { max-width: 100%; display: block; }
+button { font-family: inherit; cursor: pointer; border: none; background: none; color: inherit; }
+a { color: inherit; text-decoration: none; -webkit-tap-highlight-color: transparent; }
+ul, ol { list-style: none; }
+
+/* ========== Typography ========== */
+.font-serif { font-family: var(--font-serif); }
+.font-mono  { font-family: var(--font-mono); }
+
+h1, h2, h3, h4 { font-weight: 700; line-height: 1.35; letter-spacing: 0.01em; }
+h1 { font-size: clamp(28px, 7vw, 36px); }
+h2 { font-size: clamp(22px, 5.5vw, 28px); }
+h3 { font-size: clamp(18px, 4.5vw, 22px); }
+h4 { font-size: 16px; }
+
+p { color: var(--text-secondary); }
+
+.eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent-crimson);
+  font-family: var(--font-mono);
+}
+
+.text-gradient-crimson {
+  background: var(--grad-crimson);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.text-gradient-cyan {
+  background: var(--grad-cyan);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+/* ========== Layout ========== */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 var(--space-5);
+}
+
+.section {
+  padding: var(--space-16) 0;
+  position: relative;
+}
+
+.section-tight {
+  padding: var(--space-10) 0;
+}
+
+.divider {
+  height: 1px;
+  background: var(--grad-divider);
+  margin: var(--space-10) 0;
+}
+
+.divider-dot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  margin: var(--space-10) 0;
+  color: var(--text-muted);
+}
+
+.divider-dot::before,
+.divider-dot::after {
+  content: '';
+  flex: 1;
+  height: 1px;
+  background: var(--border-faint);
+}
+
+/* ========== Glass Card ========== */
+.glass {
+  background: var(--grad-glass);
+  backdrop-filter: blur(20px) saturate(140%);
+  -webkit-backdrop-filter: blur(20px) saturate(140%);
+  border: 1px solid var(--border-soft);
+  border-radius: var(--r-lg);
+}
+
+.card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-faint);
+  border-radius: var(--r-lg);
+  padding: var(--space-6);
+  transition: transform var(--t-mid), border-color var(--t-mid);
+}
+
+.card:active {
+  transform: scale(0.98);
+  border-color: var(--border-strong);
+}
+
+/* ========== Tags / Pills ========== */
+.tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: var(--r-pill);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  font-family: var(--font-mono);
+  background: var(--bg-elevated);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-faint);
+}
+
+.tag-correct  { color: var(--status-correct); border-color: rgba(74, 222, 128, 0.3); background: rgba(74, 222, 128, 0.08); }
+.tag-caution  { color: var(--status-caution); border-color: rgba(255, 181, 71, 0.3); background: rgba(255, 181, 71, 0.08); }
+.tag-wrong    { color: var(--status-wrong);   border-color: rgba(255, 61, 90, 0.3);  background: rgba(255, 61, 90, 0.08); }
+.tag-crimson  { color: var(--accent-crimson); border-color: rgba(255, 61, 90, 0.3);  background: rgba(255, 61, 90, 0.08); }
+.tag-cyan     { color: var(--accent-cyan);    border-color: rgba(79, 217, 255, 0.3); background: rgba(79, 217, 255, 0.08); }
+.tag-violet   { color: var(--accent-violet);  border-color: rgba(159, 123, 255, 0.3);background: rgba(159, 123, 255, 0.08); }
+
+/* ========== Button ========== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 14px 22px;
+  border-radius: var(--r-pill);
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: all var(--t-mid);
+  min-height: 48px;
+  white-space: nowrap;
+}
+
+.btn-primary {
+  background: var(--grad-crimson);
+  color: white;
+  box-shadow: 0 4px 16px rgba(255, 61, 90, 0.35);
+}
+
+.btn-primary:active { transform: scale(0.97); }
+
+.btn-ghost {
+  background: transparent;
+  color: var(--text-primary);
+  border: 1px solid var(--border-strong);
+}
+
+.btn-ghost:active { background: var(--bg-elevated); }
+
+.btn-block { width: 100%; }
+
+/* ========== Utility ========== */
+.flex { display: flex; }
+.flex-col { flex-direction: column; }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.gap-2 { gap: var(--space-2); }
+.gap-3 { gap: var(--space-3); }
+.gap-4 { gap: var(--space-4); }
+
+.mb-2 { margin-bottom: var(--space-2); }
+.mb-3 { margin-bottom: var(--space-3); }
+.mb-4 { margin-bottom: var(--space-4); }
+.mb-6 { margin-bottom: var(--space-6); }
+.mb-8 { margin-bottom: var(--space-8); }
+.mt-4 { margin-top: var(--space-4); }
+.mt-6 { margin-top: var(--space-6); }
+.mt-8 { margin-top: var(--space-8); }
+
+.text-center { text-align: center; }
+.text-sm { font-size: 13px; }
+.text-xs { font-size: 11px; }
+
+/* ========== Scroll Reveal ========== */
+.reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 800ms cubic-bezier(0.25, 0.8, 0.25, 1),
+              transform 800ms cubic-bezier(0.25, 0.8, 0.25, 1);
+  will-change: opacity, transform;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Prevent text selection flicker on tap */
+body { -webkit-user-select: text; user-select: text; }
+
+/* ========== Scrollbar (hidden) ========== */
+::-webkit-scrollbar { width: 0; background: transparent; }

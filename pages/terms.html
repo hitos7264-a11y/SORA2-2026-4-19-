@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover"><meta name="theme-color" content="#05060a">
+<title>必須専門用語30選 | SORA2の終焉</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;600;700;800&family=Noto+Serif+JP:wght@400;500;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/design-system.css"><link rel="stylesheet" href="../css/components.css">
+<style>
+.term-filter {
+  display: flex; gap: 8px; overflow-x: auto; padding: 4px 0 12px; scrollbar-width: none;
+}
+.term-filter::-webkit-scrollbar { display: none; }
+.term-filter-btn {
+  flex-shrink: 0; padding: 8px 14px; border-radius: var(--r-pill); font-size: 12px; font-weight: 600;
+  background: var(--bg-surface); color: var(--text-secondary); border: 1px solid var(--border-faint);
+  font-family: var(--font-mono); letter-spacing: 0.05em; transition: all var(--t-fast);
+}
+.term-filter-btn.active { background: var(--grad-crimson); color: white; border-color: transparent; }
+.term-toggle { position: relative; }
+.term-search {
+  width: 100%; padding: 12px 16px; background: var(--bg-surface); border: 1px solid var(--border-faint);
+  border-radius: var(--r-md); color: var(--text-primary); font-size: 14px; font-family: var(--font-sans);
+  margin-bottom: 12px; outline: none;
+}
+.term-search:focus { border-color: var(--accent-crimson); }
+.term-empty { text-align: center; color: var(--text-tertiary); padding: 40px 0; font-size: 13px; }
+</style>
+</head>
+<body>
+<header class="app-header"><div class="app-header-inner"><a href="../index.html" class="app-logo"><span class="app-logo-mark">S2</span><span>SORA2の終焉</span></a><button class="menu-btn" id="menuBtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h18M3 6h18M3 18h18"/></svg></button></div></header>
+<div class="drawer-backdrop" id="drawerBackdrop"></div>
+<aside class="drawer" id="drawer"><div class="drawer-header"><div class="app-logo"><span class="app-logo-mark">S2</span><span>メニュー</span></div><button class="drawer-close" id="drawerClose"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div id="drawerBody"></div></aside>
+
+<main class="article"><div class="container">
+<a href="../index.html" class="article-breadcrumb">← トップに戻る</a>
+<header class="article-header reveal">
+<div class="article-chapter-num">GLOSSARY · 30 TERMS</div>
+<h1 class="article-title">必須専門用語<br>30選</h1>
+<p class="article-lede">技術・経済・戦略・社会の4領域から精選。タップで解説を展開できます。</p>
+</header>
+
+<div class="mb-4 reveal">
+<input type="text" class="term-search" id="termSearch" placeholder="用語を検索... (例: DiT, バーンレート, 肖像権)">
+</div>
+<div class="term-filter reveal" id="termFilter">
+<button class="term-filter-btn active" data-cat="all">ALL</button>
+<button class="term-filter-btn" data-cat="技術">技術 · 8</button>
+<button class="term-filter-btn" data-cat="経済">経済 · 8</button>
+<button class="term-filter-btn" data-cat="戦略">戦略 · 6</button>
+<button class="term-filter-btn" data-cat="社会">社会 · 8</button>
+</div>
+
+<div class="term-list" id="termList"></div>
+<div class="term-empty" id="termEmpty" style="display:none;">該当する用語が見つかりません。</div>
+
+<div class="divider-dot">● ● ●</div>
+
+<div class="fact-box reveal">
+<div class="fact-box-label">💡 補足 — 選定から外した準重要用語</div>
+<strong>Mode Collapse</strong>（モード崩壊）— Bill Peeblesの退社ツイートで比喩的に使用<br>
+<strong>Mythos / Capybara</strong> — Anthropic次世代Claudeの流出事件（追補13）<br>
+<strong>Wan 2.6 / Seedance 2.0 / Veo 3.1 / Kling 3.0</strong> — 競合モデル群<br>
+<strong>Prism</strong> — Kevin Weil率いた科学者向けワークスペース（Codexへ統合）<br>
+<strong>Instant Checkout</strong> — OpenAIのEC機能（スーパーアプリ戦略の一角）
+</div>
+
+<div class="highlight-box reveal mt-6">
+<div class="highlight-box-eyebrow">THE FOUR-STAGE LOGIC</div>
+<div class="highlight-box-title">30用語を串刺しで読む、<br>四段の因果鎖</div>
+<div class="highlight-box-body">
+<strong>(1)</strong> DiTアーキテクチャが生む推論コスト爆発<br>
+&nbsp;&nbsp;&nbsp;↓<br>
+<strong>(2)</strong> ユニット・エコノミクス破綻とバーンレート悪化<br>
+&nbsp;&nbsp;&nbsp;↓<br>
+<strong>(3)</strong> IPO前の身じまいとしての撤退<br>
+&nbsp;&nbsp;&nbsp;↓<br>
+<strong>(4)</strong> ワールドモデル / Spudへのリソース再配分
+</div>
+</div>
+
+</div></main>
+
+<nav class="bottom-nav"><div class="bottom-nav-inner">
+<a href="../index.html" class="bottom-nav-link"><svg class="bottom-nav-icon" viewBox="0 0 24 24"><path d="M3 12l9-9 9 9M5 10v10h14V10"/></svg><span class="bottom-nav-label">HOME</span></a>
+<a href="../index.html#timeline" class="bottom-nav-link"><svg class="bottom-nav-icon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span class="bottom-nav-label">年表</span></a>
+<a href="../index.html#main-chapters" class="bottom-nav-link"><svg class="bottom-nav-icon" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg><span class="bottom-nav-label">本編</span></a>
+<a href="terms.html" class="bottom-nav-link active"><svg class="bottom-nav-icon" viewBox="0 0 24 24"><path d="M4 4h16v16H4zM4 9h16M9 4v16"/></svg><span class="bottom-nav-label">用語</span></a>
+<a href="errata.html" class="bottom-nav-link"><svg class="bottom-nav-icon" viewBox="0 0 24 24"><path d="M12 9v3M12 16h.01M4.93 19h14.14c1.54 0 2.5-1.66 1.73-3L13.73 5.05a2 2 0 0 0-3.46 0L3.2 16c-.77 1.34.19 3 1.73 3z"/></svg><span class="bottom-nav-label">訂正</span></a>
+</div></nav>
+
+<script>window.BASE_PATH = '../';</script>
+<script src="../js/data.js"></script>
+<script src="../js/chapter-renderer.js"></script>
+<script>
+(function() {
+  const D = window.SORA_DATA;
+  const list = document.getElementById('termList');
+  const search = document.getElementById('termSearch');
+  const filter = document.getElementById('termFilter');
+  const empty = document.getElementById('termEmpty');
+
+  let activeCat = 'all';
+  let query = '';
+
+  function render() {
+    list.innerHTML = '';
+    const q = query.trim().toLowerCase();
+    const filtered = D.terms.filter(t => {
+      if (activeCat !== 'all' && t.cat !== activeCat) return false;
+      if (q && !(t.ja.toLowerCase().includes(q) || t.en.toLowerCase().includes(q) || t.desc.toLowerCase().includes(q))) return false;
+      return true;
+    });
+
+    if (filtered.length === 0) {
+      empty.style.display = 'block';
+      return;
+    }
+    empty.style.display = 'none';
+
+    filtered.forEach((t, idx) => {
+      const item = document.createElement('div');
+      item.className = 'term-item';
+      item.innerHTML = `
+        <div class="term-head">
+          <div class="term-head-content">
+            <div class="term-en">${t.en}</div>
+            <div class="term-ja">${t.ja}</div>
+          </div>
+          <div class="term-toggle"></div>
+        </div>
+        <div class="term-body"><div class="term-body-inner">${t.desc}</div></div>
+      `;
+      const head = item.querySelector('.term-head');
+      head.addEventListener('click', () => item.classList.toggle('open'));
+      list.appendChild(item);
+    });
+  }
+
+  filter.addEventListener('click', (e) => {
+    const btn = e.target.closest('.term-filter-btn');
+    if (!btn) return;
+    filter.querySelectorAll('.term-filter-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    activeCat = btn.dataset.cat;
+    render();
+  });
+
+  search.addEventListener('input', (e) => {
+    query = e.target.value;
+    render();
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>

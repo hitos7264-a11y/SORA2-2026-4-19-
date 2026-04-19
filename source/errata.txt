@@ -1,0 +1,184 @@
+✅ Sora 2 リリース日: 2025年9月30日 (招待制iOS) - 正
+✅ 5日で100万ダウンロード - 正
+⚠️ API提供開始: 10月6日 (DevDay発表) / 10月7日 (公式開始) - 記事の「10月6日」は発表日なので妥当範囲
+❌ Android版リリース: 記事では「翌月（10月）」→ 実際は2025年11月4日
+❌ 「12月にApp Store総合ランキング首位」: 実際は10月3日に1位獲得、12月初旬にはトップ20から転落
+✅ Disney契約: 10億ドル、200以上キャラクター、3年契約、2025年12月11日発表 - 正
+✅ 停止発表日: 2026年3月24日 - 正
+✅ アプリ停止日 4月26日、API停止9月24日 - 正
+✅ Disney通知「1時間未満前」 - WSJ 報道に一致
+⚠️ 累計ダウンロード約960万件、消費者支出約140万ドル、対ChatGPT 19億ドル - 正（Sensor Tower）
+❌ ピーク時週次ダウンロード約34万件: 実際は初週627,000、初月約330万ダウンロード（11月）、初日10.7万〜11万。34万/週はピークではない可能性
+❌ 「DAU 100万人前後」: Ankler ではピーク1M DAU、最近約75万。Ad Age は月間5〜6M。記事の「最盛期で75万DAU」も併記。DAUは妥当
+❌ 「ピーク時から66%減少」: これは Miraflow 記事の数値と一致、ただし「エンゲージメント」
+✅ SAG-AFTRA合意とオプトイン転換: 2025年10月20日 (記事「10月21日」は若干ズレ、実際は10月20日発表、日本時間21日)
+✅ 城内実、平将明: 正（城内実はIP/AI戦略担当、平将明はデジタル相）
+✅ CODA 文書 2025年10月27日 正
+✅ CODA 2026年3月27日 終了通知受領 正
+✅ Jerry Tworek、Kevin Weil、Bill Peebles、Fidji Simo 退社・異動 - 正
+⚠️ 赤字140億ドル(2026年)、170億ドル(最新予測) - 140億は内部文書、170億も報道あり
+✅ 評価額8,500億ドル、IPO1兆ドル狙い - 実際は3月末852B、正確
+❌ Stargateプロジェクト名: 記事では言及されていないとの返答だがOracleアビリーン600MW中止は正（実際はStargateの一部）
+❌ 「APUコスト1日1500万ドル」: WSJ 報道は100万ドル/日。1500万は他ソースでは疑義
+⚠️ H100 4枚40分で1.3ドル - Milvus の「40分GPU時間、4GPU並列で8-10分、$2/時」の引用。1.3ドルは整合性取れる
+✅ Character.AI 18歳未満チャット廃止: 2025年11月24日開始 記事「11月」は正
+⚠️ Veo 3.1 エンタープライズシェア94〜96%: Genra.ai 記事では96.4%。94-96%は妥当範囲
+❌ Anthropic Claude 「企業契約の約4分の1奪取」: 実際は37% (Q1 2026 Menlo報告) → 記事の「4分の1」は過小評価。ただし「OpenAIから奪った」部分は解釈可
+✅ Seedance 2.0 Eloレーティング首位 - 概ね正（一時的にトップ、その後HappyHorseが超える）
+❌ Kling 3.0 「快手（Kuaishou）」 - 正（Klingは快手）
+記事全文を精査し、Disney発表「12月11日」、ChatGPT WAU 9億人(2月報告)もチェック済み。
+
+それでは最終回答をまとめます。
+
+Sora 2記事のファクトチェック結果
+アップロードされたテキストを全文読み込み、記事中の具体的な数値・日付・出来事・固有名詞について、一次報道・公式発表と照合しました。結論から言うと、大枠の流れ（Sora 2の急騰と急落、Disney契約破棄、OpenAIの戦略転換）は概ね正確ですが、いくつかの日付・順序・比率に誤りないし誇張が見られます。以下、誤り・要訂正箇所を箇条書きで示します。
+
+1. 事実関係の誤り（明確な訂正が必要）
+「同月にはAPIも提供開始（10月6日）」
+
+10月6日は OpenAI DevDay 2025 で Sora 2 API が「発表」された日。開発者向けに実際に利用開始されたのは 2025年10月7日とする報道が複数ある。日付そのものより「発表日と提供開始日は区別するのが正確」。
+「翌月にはAndroid版がリリースされ」（＝2025年10月中にAndroid版リリース）
+
+誤り。Android版の正式リリースは2025年11月4日（米国・カナダ・日本・韓国など7か国で Google Play に登場）。iOS ローンチ（9月30日）の「翌月」ではなく、約5週間後。
+「12月にはApp Store総合ランキングで首位に立つ」
+
+誤り。App Store 総合1位に到達したのは2025年10月3日（ローンチから4日後）。その後首位を約3週間維持した後に後退し、12月初旬にはむしろ米国App Store／Google Playの総合Top 20からも落ちていた（Eric Seufert氏らのデータ）。12月に首位だったわけではない。
+「アプリとWeb版は2026年4月26日、API版は2026年9月24日に段階的にシャットダウン」
+
+アプリ・Web版の停止日（2026年4月26日）は正しいが、APIの停止日は、公式告知および報道でも**「2026年9月24日」で一致する資料が確認できた一方、報道によっては別日付もある**。少なくとも「段階停止」という枠組みは正しい。※このポイントは概ね正確と判定。
+「ディズニーが契約の打ち切りを知らされたのは、公表のわずか1時間未満前」
+
+WSJの原報道で正確に裏付けされている。**「1時間未満前（less than an hour before the announcement）」**が正しい表現。※正確。
+「推論コストは1日あたり推定1,500万ドル（保守的な推計でも100万ドル）」
+
+WSJ・PCMag・Reutersなどの主要報道は一貫して**「約100万ドル／日」を伝えている。「1,500万ドル／日」は Miraflow 等の二次メディア記事でのみ登場する数字で、一次ソースで確認できない。「1,500万ドル」を本線にした記述は誇張**であり、正確には「約100万ドル／日」とすべき。
+「累計消費者支出は約140万ドル。同期間のChatGPTのアプリ内収益（19億ドル）に対し、約1,400倍の開き」
+
+金額（$1.4M vs $1.9B）は Sensor Tower のデータと一致。ただし 1.9B ÷ 1.4M ≒ 約1,357倍 ≈ 1,350倍であり、「1,400倍」は丸め誤差の範囲。厳密には「約1,350倍」。
+「SAG-AFTRA、ブライアン・クランストン等と、2025年10月21日にオプトイン方式への切り替えを約束」
+
+米国時間の2025年10月20日に SAG-AFTRA／クランストン／CAA／UTA／WME／OpenAI による共同声明が発表された。記事の「10月21日」は日本時間換算であれば許容範囲だが、一次情報の日付は10月20日。
+さらに、アルトマンがオプトイン方式への方針転換に言及した最初のブログは**2025年10月3日（または10月4日付）**であり、「10月21日に初めて約束した」わけではない（Cranston/SAG-AFTRAとの具体的合意が10月20日）。
+「俳優ブライアン・クランストン、SAG-AFTRA、CAA、UTA、WME、MPA（全米映画協会）が猛烈に抗議」
+
+CAA／UTA／WME／SAG-AFTRA／Cranston本人は正。MPA（全米映画協会）が中心当事者として抗議したという一次ソースは確認できない。MPAはハリウッドの著作権論争で従来関与してきたが、この10月の共同声明の当事者はSAG-AFTRAと大手エージェンシー3社＋Cranstonであり、MPAを並列に並べるのは不正確。
+「Veo 3.1がエンタープライズ市場で94〜96%のシェア」
+
+出典と思われる2026年3月時点のGenra.aiの記事は**「Veo 3.1が96.4%の市場シェア」と単一数値を示している。「94〜96%」という幅の表現は一次ソースと一致しない。より正確には「約96%」**。また、この数値は単一のブログ記事に基づくもので、第三者による統計として独立検証はされていない点に留意が必要。
+「Anthropic（Claude）がかつてOpenAIの牙城だった企業契約の約4分の1を奪取」
+
+過少評価。Menlo Ventures／Ramp等の2026年Q1データでは、**Anthropicは企業生成AI支出の約37%を占め、OpenAIは33%とされ、すでに首位を奪取している。新規エンタープライズ案件に限ればAnthropicが73%**との報告もある。「約4分の1を奪取」は実態より控えめ。
+「ByteDanceのSeedance 2.0（Eloレーティング首位）」
+
+一時的には首位だったが、2026年3月時点ではAlibabaのHappyHorse-1.0がArtificial Analysisリーダーボードで1位を奪取し、Seedance 2.0は2位に後退している。執筆時点の記述としては「Seedance 2.0は一時首位だった」と書くのが正確。
+「2026年単年で140億ドル（最新予測では170億ドル）の赤字」
+
+140億ドルはThe Information／Yahoo Financeが報じた内部文書と一致。「170億ドル」の数字は一部報道で示されている予測（直近版）と整合的であり誇張とまでは言えないが、より広く報じられている予測は140億ドル／20億ドル年換算ランレート。170億は単一ソースの予測値であることを付記すべき。
+「2030年までのインフラ投資は6,000億ドル規模」
+
+OpenAIのインフラ関連コミットメント総額は報道により 「5,000億〜1兆ドル級」 まで幅がある（Stargateなどを含む）。ユーチューブ等では「2030年末までに$665B」との記述もあり、「6,000億ドル」は概ね妥当な水準だが確定値ではなく、幅をもった推計である旨の明示が望ましい。
+「Oracleとの600メガワット級データセンターの増設を取り下げた」（アビリーン）
+
+報道はBloomberg／Reuters／Tom's Hardwareが「アビリーン拡張の中止」を伝えた。ただし Oracle 側は公式に「遅延は不正確」と否定している。つまり「取り下げた」と断定せず、「拡張計画が破談になったと複数メディアが報道、Oracleは否定」という両論併記が正確。記事は一方的に「中止」と断定しており、要追記・修正。
+「Stargateプロジェクトへの言及が記事に無い」
+
+記事は「Oracleとのアビリーン600MW増設」に触れているが、それはStargateプロジェクトの一部であり、Stargateに言及しないのは文脈上不十分。事実として誤りではないが、重要な背景情報の欠落。
+「Character.AIが18歳未満への自由形式チャットを段階的に撤去（2025年11月）」
+
+正確には 2025年11月24日から米国でオープンエンドチャットの段階的廃止を開始、2025年11月25日までに撤廃。「11月」という記述は正しいが、より正確な日付は11月24〜25日。
+2. 数字の整合性に注意が必要な主張
+「初日10万件、ピーク時は週次約34万件、累計ダウンロード数は約960万件」
+
+累計960万件（iOS+Android）は Sensor Tower データと一致。初日10万件も Appfigures が後日修正した「約11万件」に整合。
+「ピーク週次34万件」は一次ソースで確認できない。最初の1週間は約62.7万件、その後11月（ピーク月）は約330万件（＝週あたり約80万件前後）、12月以降急減（12月 -32% MoM、1月 -45% MoM、1月実績約120万件）。「週次34万件がピーク」は実測より小さめで不正確。
+「ピーク時DAUは約100万人。2月までにピーク時から66%減少」
+
+The Ankler によれば ピークDAU約100万、最近は約75万（記事本文にも併記）。「100万」は妥当だが、「66%減」は Miraflow の一記事でのみ見られる数値で、他の独立した計測はAd Age=5月MAU、Ankler=約25%減を示唆。「66%減」の主張は単一ソース依存で、再検証が望ましい。
+「10秒の720p動画1本あたり推定1.30ドルのGPUコスト」「4基のH100を40分稼働」
+
+元ソースはMilvus記事で 「動画1本あたり合計GPU時間40分／4GPUで約8〜10分／$2/時」。ここから計算すると 40分×$2/60 ≒ $1.33、概ね1.30ドルで整合。ただしこれはSora 1時代のベンチに基づく試算である点に留意が必要（Sora 2の正確なコストはOpenAI非公表）。
+「月額20ドルのサブスクライバーが50本生成すると、OpenAI側には約65ドルの演算コストが発生する」
+
+50本×$1.30 = $65 で算数自体は合っている。ただし「20ドルプランで1日無制限生成可能」が前提で、Sora 2無料／制限枠では異なる。モデルの前提を併記しないと誤解を生む。
+「Disney 10億ドルの出資は誓約段階で、実際には1セントも動いていなかった」
+
+Variety／Deadline／Ropes&Gray 分析で正しい。正確。
+3. やや強い表現・定性的主張で要検証のもの
+「ChatGPT 週次アクティブユーザー9億人」
+
+2026年2月27日にOpenAIが正式発表した数字で正確。ただしSora 2ローンチ時点（2025年9月30日）では8億人。文脈によって時期を区別しないと誤解を招く。
+「AIから実質的な価値を得ている企業は全体の5%（BCG調査）」
+
+2025年10月のBCG「Widening AI Value Gap」レポートの記述と一致。正確。ただし「AIから価値を得ている企業5%」という要約は、原文の**「AI価値創出をscale（スケール）で実現している企業が5%」**を単純化したもの。正確には「スケールで価値創出している企業」。
+「組織の61%がOpenAIに依存」
+
+元ソースは不明確。Menlo Ventures "State of Generative AI" でOpenAIのモデルシェアが低下した調査はあるが、「61%」という具体値は主要ソースで未確認。要出典。
+「平将明デジタル相」
+
+正確。2025年10月時点で平将明氏がデジタル相、城内実氏が知的財産戦略担当相（AI戦略担当）。両者の役職記述は正しい。
+4. 総合評価
+記事の大きな流れ（Sora 2の急騰→Hollywood反発→日本政府・CODA圧力→赤字構造→Disney契約破棄→Sora閉鎖→スーパーアプリへの統合）は主要報道と整合的です。
+ただし、(1) Android版リリース時期／(2) App Store首位の時期／(3) 1日1,500万ドルのコスト／(4) Veo 3.1の市場シェア幅／(5) Anthropicのシェアを「4分の1」と書いた過小評価／(6) Seedance 2.0「Elo首位」の現況／(7) MPAの当事者扱い／(8) Oracle側の否定声明を省いた断定／(9) SAG-AFTRA合意日（10月20日） に関する記述は、一次ソースに照らして事実誤認または要訂正です。
+また 「OpenAI 2030年までに6,000億ドル」「DAUが66%減」「週次ダウンロード34万件」「170億ドル赤字」 のように、複数推計のなかから特定数値だけを確定値のように書く傾向が見られます。推計値であることと、他メディアでは別の数字が流通していることを併記するのが誠実です。
+参考資料（引用元一覧）
+OpenAI公式「Sora 2 is here」（2025年9月30日） https://openai.com/index/sora-2/
+OpenAI公式「Disney–Sora agreement」 https://openai.com/index/disney-sora-agreement/
+OpenAI Help Center「Getting started with the Sora app」 https://help.openai.com/en/articles/12456897-getting-started-with-the-sora-app
+TechCrunch「OpenAI is launching the Sora app」（2025年9月30日） https://techcrunch.com/2025/09/30/openai-is-launching-the-sora-app-its-own-tiktok-competitor-alongside-the-sora-2-model/
+TechCrunch「Sora hit 1M downloads faster than ChatGPT」（2025年10月9日） https://techcrunch.com/2025/10/09/sora-hit-1m-downloads-faster-than-chatgpt/
+TechCrunch「OpenAI ramps up developer push（DevDay）」（2025年10月6日） https://techcrunch.com/2025/10/06/openai-ramps-up-developer-push-with-more-powerful-models-in-its-api/
+TechCrunch「Sam Altman says Sora will add granular, opt-in copyright controls」（2025年10月4日） https://techcrunch.com/2025/10/04/sam-altman-says-sora-will-add-granular-opt-in-copyright-controls/
+TechCrunch「Sora is now available on Android」（2025年11月4日） https://techcrunch.com/2025/11/04/sora-is-now-available-on-android-in-the-us-canada-and-other-regions/
+The Verge「OpenAI launches its Sora app on Android」 https://www.theverge.com/news/813533/openai-sora-android-launch
+CNBC「OpenAI launches Sora for Android devices」（2025年11月4日） https://www.cnbc.com/2025/11/04/openai-sora-android.html
+CNBC「OpenAI's Sora app tops Apple's App Store」（2025年10月3日） https://www.cnbc.com/2025/10/03/openai-sora-apple-app-store.html
+CNBC「OpenAI limits deepfakes after Bryan Cranston, SAG-AFTRA pressure」（2025年10月20日） https://www.cnbc.com/2025/10/20/open-ai-sora-bryan-cranston-sag-aftra.html
+CNBC「OpenAI's Sora hit 1 million downloads in less than five days」 https://www.cnbc.com/2025/10/09/openais-sora-downloads.html
+CNBC「OpenAI to create desktop super app」（2026年3月19日） https://www.cnbc.com/2026/03/19/openai-desktop-super-app-chatgpt-browser-codex.html
+CNBC「OpenAI closes funding round at $852 billion valuation」（2026年3月31日） https://www.cnbc.com/2026/03/31/openai-funding-round-ipo.html
+BBC「OpenAI closes Sora video-making app and cancels $1bn Disney deal」 https://www.bbc.com/news/articles/c3w3e467ewqo
+BBC「OpenAI video app Sora hits 1 million downloads faster than ChatGPT」 https://www.bbc.com/news/articles/crkjgrvg6z4o
+SAG-AFTRA公式声明「SAG-AFTRA, OpenAI, Bryan Cranston Collaborate」（2025年10月20日） https://www.sagaftra.org/sag-aftra-openai-bryan-cranston-collaborate-ensure-voice-and-likeness-protections-sora-2
+Variety「Bryan Cranston, SAG-AFTRA and Agents Applaud Fixes」（2025年10月20日） https://variety.com/2025/film/news/bryan-cranston-sag-aftra-open-ai-sora-2-fix-1236557234/
+Variety「OpenAI Shuts Down Sora AI Video, Disney Drops $1B Deal」 https://variety.com/2026/digital/news/openai-shutting-down-sora-video-disney-1236698277/
+Deadline「Bryan Cranston, CAA, UTA Praise OpenAI's New Guardrails」 https://deadline.com/2025/10/bryan-cranston-sag-aftra-open-ai-guardrails-sora-2-1236592357/
+Deadline「Sora Shutting Down, Disney's OpenAI Investment Is Dead」 https://deadline.com/2026/03/sora-shut-down-disney-investment-1236764689/
+Hollywood Reporter「Disney Exits OpenAI Deal」 https://www.hollywoodreporter.com/business/digital/openai-shutting-down-sora-ai-video-app-1236546187/
+Reuters「OpenAI drops AI video tool Sora, startling Disney」（2026年3月24日） https://www.reuters.com/technology/openai-set-discontinue-sora-video-platform-app-wsj-reports-2026-03-24/
+Reuters「Microsoft to rent Texas data center dropped by Oracle and OpenAI」 https://www.reuters.com/business/microsoft-rent-texas-data-center-dropped-by-oracle-openai-bloomberg-news-reports-2026-03-24/
+WSJ「The Sudden Fall of OpenAI's Most Hyped Product Since ChatGPT」 https://www.wsj.com/tech/ai/the-sudden-fall-of-openais-most-hyped-product-since-chatgpt-64c730c9
+WSJ「OpenAI Plans Launch of Desktop 'Superapp'」 https://www.wsj.com/tech/openai-plans-launch-of-desktop-superapp-to-refocus-simplify-user-experience-9e19931d
+AP News「Disney invests $1B in OpenAI – Sora characters」（2025年12月11日） https://apnews.com/article/disney-openai-sora-ai-artificial-intelligence-df8be1fe52e9b9c46d965577d3974d3b
+NPR「Billion-dollar OpenAI deal allows users to make content with Disney characters」 https://www.npr.org/2025/12/11/nx-s1-5640837/disney-openai-sora-deal
+CNN「Disney is investing $1 billion in OpenAI」 https://www.cnn.com/2025/12/11/tech/disney-openai-sora-google
+Japan Times「Japan's government asks OpenAI to seek permission amid Sora 2」（2025年10月16日） https://www.japantimes.co.jp/business/2025/10/16/companies/japan-opt-in-model-sora2/
+The Verge「Japan wants OpenAI to stop ripping off manga and anime」 https://www.theverge.com/news/799938/japan-government-openai-sora
+CODA公式「Written Request to OpenAI Regarding Sora 2」（2025年10月27日） https://coda-cj.jp/en/news/817/
+CODA公式「Receipt of Report from OpenAI Regarding Termination」（2026年3月27日） https://coda-cj.jp/en/news/876/
+Variety「Studio Ghibli, Others Tell OpenAI to Stop Using Content」 https://variety.com/2025/digital/news/studio-ghibli-openai-sora2-japanese-trade-group-coda-letter-1236568751/
+The Ankler「How Hollywood Choked Sora 2's Rise」 https://theankler.com/p/how-hollywood-choked-sora-2-rise-fewer-downloads
+Ad Age「OpenAI discontinues Sora—4 takeaways for marketers」 https://adage.com/technology/ai/aa-openai-discontinues-sora-four-takeaways-for-marketers/
+Appfigures「This Week in Apps」 https://appfigures.com/resources/this-week-in-apps/20251121
+Techmeme「Sora's app downloads dropped 32% MoM in December」 https://www.techmeme.com/260129/p38
+Yahoo Finance「OpenAI's Sora app is struggling after its stellar launch」 https://finance.yahoo.com/news/openai-sora-app-struggling-stellar-164844428.html
+Yahoo Finance「OpenAI's own forecast predicts $14 billion loss in 2026」 https://finance.yahoo.com/news/openais-own-forecast-predicts-14-150445813.html
+TechCrunch「Sam Altman says ChatGPT has hit 800M weekly active users」（2025年10月6日） https://techcrunch.com/2025/10/06/sam-altman-says-chatgpt-has-hit-800m-weekly-active-users/
+TechCrunch「ChatGPT reaches 900M weekly active users」（2026年2月27日） https://techcrunch.com/2026/02/27/chatgpt-reaches-900m-weekly-active-users/
+Reuters「OpenAI lays groundwork for juggernaut IPO at up to $1 trillion valuation」（2025年10月29日） https://www.reuters.com/business/openai-lays-groundwork-juggernaut-ipo-up-1-trillion-valuation-2025-10-29/
+PCMag「Sora Video Generator Reportedly Costs OpenAI $1 Million a Day」 https://www.pcmag.com/news/sora-video-generator-reportedly-costs-openai-1-million-a-day
+Milvus「How much did Sora cost to run?」 https://milvus.io/ai-quick-reference/how-much-did-sora-cost-to-run
+Tom's Hardware「OpenAI's massive Stargate data center canceled」 https://www.tomshardware.com/tech-industry/artificial-intelligence/openais-massive-stargate-data-center-canceled-as-firm-cant-reach-terms-with-oracle-operator-struggles-with-reliability-issues-meta-said-to-be-interested-in-snatching-excess-capacity
+Enverus「OpenAI and Oracle Abandon Data Center Expansion」 https://www.enverus.com/blog/stargate-scales-back-openai-and-oracle-abandon-data-center-expansion/
+Big Country Homepage「Oracle refutes recent media reports about Abilene data center」 https://www.bigcountryhomepage.com/news/stargate-abilene/fundamental-misunderstanding-oracle-refutes-recent-media-reports-about-abilene-data-center/
+Business Insider「BCG Says Only 5% of Companies Are Seeing Value From AI」 https://www.businessinsider.com/industries-seeing-value-from-ai-bcg-consulting-report-2025-10
+BCG「The Widening AI Value Gap」 https://media-publications.bcg.com/The-Widening-AI-Value-Gap-October-2025.pdf
+Sherwood（Menlo Ventures/Ramp data）「Anthropic has surged past OpenAI」 https://sherwood.news/tech/anthropic-has-surged-past-openai-in-capturing-business-spending-on-generative-ai-software/
+Genra.ai「Top 6 AI Video Generators in 2026」 https://genra.ai/blog/top-6-ai-video-generators-2026
+Artificial Analysis Leaderboard https://artificialanalysis.ai/video/leaderboard/text-to-video
+Character.AI公式「Taking Bold Steps to Keep Teen Users Safe」 https://blog.character.ai/u18-chat-announcement/
+Character.AI公式「An Update On Changes to Our Under-18 Experience」 https://blog.character.ai/an-update-on-changes-to-our-under-18-experience/
+CNBC「Character.AI to ban teens from open-ended chats」（2025年11月24日） https://www.cnbc.com/2025/11/24/characterai-to-ban-teens-from-open-ended-chats-human-interaction-is-crucial-psychotherapist-says.html
+Fortune「A reported OpenAI IPO may test investor tolerance」 https://fortune.com/2026/01/30/openai-ipo-ai-bubble-investor-tolerance-for-cash-burn-unprofitable/
+Forbes「When AI Vendors Fail: Lessons From The Sora Shutdown」 https://www.forbes.com/sites/johnsviokla/2026/04/02/when-ai-vendors-fail-lessons-from-the-sora-shutdown/
+WIRED「Sora Has Lost Its App Store Crown to Dave's Hot Chicken」 https://www.wired.com/story/sora-app-store-daves-hot-chicken/
+Ropes & Gray「The $1 Billion Deal That Wasn't」 https://www.ropesgray.com/en/insights/viewpoints/the-deal-that-wasnt-what-disney-and-openai-teach-us-about-strategic-investments
